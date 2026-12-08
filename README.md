@@ -223,9 +223,7 @@ pipeline {
 | Conteneurisation | Docker *(à venir)* |
 
 
-HAW PINGA PINGA
-
-done done
+PINGATECH?
 
 ---
 
