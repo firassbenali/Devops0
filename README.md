@@ -227,7 +227,7 @@ PINGATECH?
 PINGA PINGA
 
 pingaaaaaaaa
-
+ping    
 ---
 
 ## 👤 Auteur
